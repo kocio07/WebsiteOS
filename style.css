@@ -1,0 +1,23 @@
+body{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: blueviolet;
+    color: white;
+
+}
+img{
+    border-radius: 16px;
+
+}
+div{
+    border: solid;
+     width: 300px;
+     border-radius: 16px;
+    padding: 16px;
+    position: absolute; 
+    top: 50%;
+     left: 50%;
+
+
+
+}
