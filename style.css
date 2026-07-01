@@ -3,6 +3,8 @@ body{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     background-color: blueviolet;
     color: white;
+    background-image: url("puffy-stars.jpg");
+    background-size: cover;
 
 }
 img{
@@ -15,9 +17,9 @@ div{
     border-radius: 16px;
     padding: 16px;
     position: absolute; 
-    top: -50%;
-    left: -50%;
-
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 
 
 }
