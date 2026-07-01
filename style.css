@@ -11,12 +11,12 @@ img{
 }
 div{
     border: solid;
-     width: 300px;
-     border-radius: 16px;
+    width: 300px;
+    border-radius: 16px;
     padding: 16px;
     position: absolute; 
-    top: 50%;
-     left: 50%;
+    top: -50%;
+    left: -50%;
 
 
 
