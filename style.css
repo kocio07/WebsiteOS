@@ -11,7 +11,7 @@ img{
     border-radius: 16px;
 
 }
-div{
+.welcomebox{
     border: solid;
     width: 300px;
     border-radius: 16px;
@@ -22,4 +22,18 @@ div{
     transform: translate(-50%, -50%);
 
 
+}
+.topbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background: rgba(83, 86, 105, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 5px;
+    border-radius: 5px;
+    box-sizing: border-box;
 }
