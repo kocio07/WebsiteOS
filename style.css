@@ -11,18 +11,51 @@ img{
     border-radius: 16px;
 
 }
-.welcomebox{
-    border: solid;
-    width: 300px;
-    border-radius: 16px;
-    padding: 16px;
-    position: absolute; 
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
 
+
+.welcomeboxwrapper{
+position: absolute;
+top: 50%;
+left:50%;
+transform:translate(-50%,-50%);
+display: flex;
+flex-direction: column;
+align-items: center;
+width: 300px;
 
 }
+.welcomebox{
+    width: 100%;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(5px);
+    overflow: hidden;
+}
+.welcomeboxheader{
+
+    padding: 6px 14px;
+    cursor: move;
+    background: rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid rgba(255,255,255,0.10);
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    color:white;
+    border-radius: 999px;
+    margin-bottom: 8px;
+    width: fit-content;
+}
+.welcomeboxcontent{
+
+    padding: 16px;
+    text-align:center;
+}
+
+
+
+
+
+
 .topbar{
     position: fixed;
     top: 0;
